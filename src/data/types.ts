@@ -55,18 +55,29 @@ export interface MenuDish {
   tag?: string;
 }
 
+export interface MenuGroup {
+  title: string;
+  subtitle?: string;
+  items: MenuDish[];
+}
+
 export interface MenuCategory {
   id: MenuTabId;
   tabLabel: string;
   heading: string;
   intro: string;
   featuredImage: string;
+  featuredCaption?: string;
+  secondaryImage?: string;
+  secondaryCaption?: string;
   items: MenuDish[];
+  groups?: MenuGroup[];
 }
 
 export interface PricingTier {
   label: string;
   price: string;
+  priceUsd: string;
   note: string;
   highlight?: boolean;
 }
@@ -171,6 +182,15 @@ export interface LocaleContent {
     unlimitedLabel: string;
     pricingFootnote: string;
     reserveCta: string;
+    currencyAllLabel: string;
+    currencyVndLabel: string;
+    currencyUsdLabel: string;
+    usdRateNote: string;
+    printableMenuCta: string;
+    printableMenuTitle: string;
+    page1Label: string;
+    page2Label: string;
+    freePerksLabel: string;
     tabs: MenuCategory[];
     pricingTiers: PricingTier[];
   };
