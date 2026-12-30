@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ivory: #FAF5ED;
+  --sand: #EFE5D4;
+  --beige: #F2E7D8;
+  --peach-footer: #ECC8AA;
+  --ink: #231F1D;
+  --muted: #5E554F;
+  --teal: #1F4E46;
+  --ocean-teal: #173E4C;
+  --terracotta: #B85D2B;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-serif: 'Lora', Georgia, serif;
+  --font-sans: 'Montserrat', system-ui, -apple-system, sans-serif;
+}
+
+:root[lang='ja'] {
+  --font-display: 'Noto Serif JP', 'Playfair Display', serif;
+  --font-serif: 'Noto Serif JP', 'Lora', serif;
+  --font-sans: 'Noto Sans JP', 'Montserrat', sans-serif;
+}
+
+:root[lang='ko'] {
+  --font-display: 'Noto Serif KR', 'Playfair Display', serif;
+  --font-serif: 'Noto Serif KR', 'Lora', serif;
+  --font-sans: 'Noto Sans KR', 'Montserrat', sans-serif;
+}
+
+:root[lang='zh-CN'] {
+  --font-display: 'Noto Serif SC', 'Playfair Display', serif;
+  --font-serif: 'Noto Serif SC', 'Lora', serif;
+  --font-sans: 'Noto Sans SC', 'Montserrat', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--ivory);
+  color: var(--ink);
+}
+
+/* Keep CJK quotes and captions upright instead of synthetic oblique */
+:root[lang='ja'] .editorial-italic,
+:root[lang='ko'] .editorial-italic,
+:root[lang='zh-CN'] .editorial-italic {
+  font-style: normal;
+}
+
+/* Refine uppercase tracking on CJK scripts so words stay cohesive */
+:root[lang='ja'] .ui-track,
+:root[lang='ko'] .ui-track,
+:root[lang='zh-CN'] .ui-track {
+  letter-spacing: 0.08em;
+}
+
+/* Subtle linen/paper grain for tactile hospitality feel */
+.paper-grain {
+  background-color: var(--ivory);
+  background-image:
+    radial-gradient(rgba(35, 31, 29, 0.028) 1px, transparent 0),
+    radial-gradient(rgba(31, 78, 70, 0.02) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Subtle Indochine patterned-tile hairline divider */
+.tile-divider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.tile-divider::before,
+.tile-divider::after {
+  content: '';
+  flex: 1;
+  max-width: 140px;
+  height: 1px;
+  background-color: rgba(35, 31, 29, 0.22);
+}
+
+/* Sharp 0px-radius 1px hairline hospitality button */
+.btn-editorial {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0px;
+  border-width: 1px;
+  border-style: solid;
+  padding: 0.85rem 1.85rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transition: background-color 320ms ease, color 320ms ease, border-color 320ms ease;
+}
+
+.btn-editorial-dark {
+  border-color: var(--ink);
+  color: var(--ink);
+  background-color: transparent;
+}
+
+.btn-editorial-dark:hover {
+  background-color: var(--teal);
+  border-color: var(--teal);
+  color: var(--ivory);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
