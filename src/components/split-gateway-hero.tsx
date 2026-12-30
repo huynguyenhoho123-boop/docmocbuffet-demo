@@ -141,7 +141,7 @@ export function SplitGatewayHero({
               <span>{BRAND_STATIC.hotlines[0]}</span>
             </a>
             <SocialMiniLinks
-              channels={['docmoc', 'instagram', 'tiktok']}
+              channels={['docmoc', 'facebook', 'instagram', 'tiktok']}
               className="hidden border-l border-ink/20 pl-4 text-[10px] font-medium uppercase tracking-[0.14em] text-ink sm:flex"
             />
           </div>

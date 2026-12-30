@@ -206,8 +206,8 @@ export const enContent: LocaleContent = {
         intro: 'Selected daily from Central Vietnam coastal waters — ideal for live charcoal grilling tableside or simmering in aromatic hotpot.',
         featuredImage: '/images/food-prawns-oysters-ice.jpg',
         featuredCaption: 'Fresh prawns, cheese-baked oysters & coastal shellfish chilled on ice.',
-        secondaryImage: '/images/food-fresh-crabs.jpg',
-        secondaryCaption: 'Live coastal crabs & daily shellfish replenished every evening.',
+        secondaryImage: '/images/fb-live-seafood-tanks.jpg',
+        secondaryCaption: 'Live crabs, prawns & clams right in front of our glowing live tanks.',
         items: [],
         groups: [
           {
@@ -248,8 +248,8 @@ export const enContent: LocaleContent = {
         intro: 'House-marinated charcoal meats paired with Vietnamese specialties and Asian & international favorites served warm all evening.',
         featuredImage: '/images/food-bbq-meat-counter.jpg',
         featuredCaption: 'Marinated BBQ meats, pork-wrapped enoki & skewers ready for charcoal.',
-        secondaryImage: '/images/food-babylon-snails.jpg',
-        secondaryCaption: 'Butter & garlic stir-fried snails and hot seafood plates.',
+        secondaryImage: '/images/fb-steamed-clams-lemongrass.jpg',
+        secondaryCaption: 'Steamed clams with lemongrass, lime leaves & fresh chilies.',
         items: [],
         groups: [
           {
@@ -298,10 +298,10 @@ export const enContent: LocaleContent = {
         tabLabel: 'Salads, Sides & Kids',
         heading: "Salads, Side Dishes & Kids' Corner",
         intro: 'Crisp tropical salads, beloved Central Vietnamese side dishes, Korean kimchi, and golden snacks crafted for younger guests.',
-        featuredImage: '/images/food-hot-appetizers.jpg',
-        featuredCaption: "Warm starters, dumplings & crispy bites for the Kids' Corner.",
-        secondaryImage: '/images/food-grilled-prawns-oysters.jpg',
-        secondaryCaption: 'Fresh spring rolls & savory sides ready to share across the table.',
+        featuredImage: '/images/fb-salad-station.jpg',
+        featuredCaption: 'Dedicated Salad & Fresh Starters buffet counter against bamboo walls.',
+        secondaryImage: '/images/food-hot-appetizers.jpg',
+        secondaryCaption: "Warm starters, shrimp crackers & crispy bites for the Kids' Corner.",
         items: [],
         groups: [
           {
@@ -345,9 +345,9 @@ export const enContent: LocaleContent = {
         heading: 'Beverages, Fresh Fruits & Desserts',
         intro: 'Cool off after an unhurried charcoal dinner with freshly brewed drinks, 7 seasonal tropical fruits, 6 pastries, and FREE complimentary ice cream.',
         featuredImage: '/images/food-drinks-desserts.jpg',
-        featuredCaption: 'Chilled beverage dispensers, seasonal fruits & assorted pastries.',
-        secondaryImage: '/images/space-evening-lights.jpg',
-        secondaryCaption: 'Linger beneath hanging glass flower jars and warm garden lights.',
+        featuredCaption: 'Chilled beverage dispensers, 7 seasonal fruits & tea service.',
+        secondaryImage: '/images/fb-dessert-pastry-rack.jpg',
+        secondaryCaption: 'Tiered wooden rack stocked with mini cakes, pastries & sweet cups.',
         items: [],
         groups: [
           {

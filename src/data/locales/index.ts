@@ -14,6 +14,7 @@ export const BRAND_STATIC = {
   kakaoHref: 'http://qr.kakao.com/talk/HJyPCq.TaPRX1sgLf70wFQKwLgc-',
   telegramHref: 'https://t.me/+84902222009',
   instagramHref: 'https://www.instagram.com/docmocbuffet',
+  facebookHref: 'https://www.facebook.com/docmocbuffet',
   tiktokHref: 'https://www.tiktok.com/@ngoc.ngoc6388',
   websiteHref: 'https://docmocbuffet.com/',
   mapsHref: 'https://maps.app.goo.gl/vQDzjRUot8tBhk6v5',

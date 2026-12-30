@@ -188,8 +188,8 @@ export const koContent: LocaleContent = {
         intro: '베트남 중부 해안에서 매일 공수하는 싱싱한 해산물. 테이블 숯불 구이나 뜨끈한 해물 전골로 즐기세요.',
         featuredImage: '/images/food-prawns-oysters-ice.jpg',
         featuredCaption: '대하·치즈 굴·조개류가 가득한 얼음 해산물 바.',
-        secondaryImage: '/images/food-fresh-crabs.jpg',
-        secondaryCaption: '매일 저녁 채워지는 신선한 꽃게와 활해산물.',
+        secondaryImage: '/images/fb-live-seafood-tanks.jpg',
+        secondaryCaption: '활어 수조 앞에서 바로 만나는 꽃게·대하·맛조개·생조개.',
         items: [],
         groups: [
           {
@@ -230,8 +230,8 @@ export const koContent: LocaleContent = {
         intro: '특제 양념 숯불 고기와 베트남·한식·해산물 볶음 등 18종의 메인 요리를 저녁 내내 넉넉하게 채워드립니다.',
         featuredImage: '/images/food-bbq-meat-counter.jpg',
         featuredCaption: '특제 양념 숯불 BBQ와 팽이버섯 고기 말이.',
-        secondaryImage: '/images/food-babylon-snails.jpg',
-        secondaryCaption: '버터 갈릭 바빌론 소라와 따뜻한 해산물 요리.',
+        secondaryImage: '/images/fb-steamed-clams-lemongrass.jpg',
+        secondaryCaption: '레몬그라스와 칠리로 향긋하게 쪄낸 조개찜.',
         items: [],
         groups: [
           {
@@ -281,10 +281,10 @@ export const koContent: LocaleContent = {
         tabLabel: '샐러드·사이드·키즈',
         heading: '샐러드 바 · 사이드 디쉬 · 키즈 존',
         intro: '상큼한 열대 샐러드, 중부 베트남 간식, 김치 2종, 아이들을 위한 따뜻한 스낵을 한자리에 모았습니다.',
-        featuredImage: '/images/food-hot-appetizers.jpg',
-        featuredCaption: '아이들도 좋아하는 따뜻한 전채와 키즈 스낵.',
-        secondaryImage: '/images/food-grilled-prawns-oysters.jpg',
-        secondaryCaption: '함께 나누어 즐기는 신선한 스프링롤과 구이.',
+        featuredImage: '/images/fb-salad-station.jpg',
+        featuredCaption: '대나무 벽 앞에 마련된 신선 샐러드 & 전채 카운터.',
+        secondaryImage: '/images/food-hot-appetizers.jpg',
+        secondaryCaption: '새우 칩과 튀김 등 아이들이 좋아하는 키즈 코너.',
         items: [],
         groups: [
           {
@@ -328,9 +328,9 @@ export const koContent: LocaleContent = {
         heading: '음료 · 무료 아이스크림 · 디저트',
         intro: '무료 아이스크림, 7종의 계절 과일, 6종의 페이스트리, 시원한 차로 여유로운 저녁을 마무리하세요.',
         featuredImage: '/images/food-drinks-desserts.jpg',
-        featuredCaption: '시원한 음료 디스펜서·계절 과일·디저트.',
-        secondaryImage: '/images/space-evening-lights.jpg',
-        secondaryCaption: '따뜻한 유리병 조명 아래 여유로운 디저트 시간.',
+        featuredCaption: '시원한 음료 디스펜서·계절 과일·음료 바.',
+        secondaryImage: '/images/fb-dessert-pastry-rack.jpg',
+        secondaryCaption: '미니 케이크와 푸딩이 가득한 원목 디저트 랙.',
         items: [],
         groups: [
           {

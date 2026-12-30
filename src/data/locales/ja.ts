@@ -188,8 +188,8 @@ export const jaContent: LocaleContent = {
         intro: '中部ベトナムの海から毎日仕入れる鮮魚介。テーブルの炭火焼きにも、香り豊かな鍋の具材にも最適です。',
         featuredImage: '/images/food-prawns-oysters-ice.jpg',
         featuredCaption: '大エビ・チーズ牡蠣・貝類が並ぶ氷上カウンター。',
-        secondaryImage: '/images/food-fresh-crabs.jpg',
-        secondaryCaption: '毎夕届く新鮮なワタリガニと活海鮮。',
+        secondaryImage: '/images/fb-live-seafood-tanks.jpg',
+        secondaryCaption: '生け簀の前で並ぶ活ガニ・大エビ・マテ貝・ハマグリ。',
         items: [],
         groups: [
           {
@@ -230,8 +230,8 @@ export const jaContent: LocaleContent = {
         intro: '自家製ダレの炭火焼き肉と、ベトナム・韓国・海鮮中華など18品の温かいメイン料理を毎日ご用意。',
         featuredImage: '/images/food-bbq-meat-counter.jpg',
         featuredCaption: '自家製ダレの炭火BBQとえのき巻き。',
-        secondaryImage: '/images/food-babylon-snails.jpg',
-        secondaryCaption: 'バイ貝のガーリックバター炒めや温かい海鮮料理。',
+        secondaryImage: '/images/fb-steamed-clams-lemongrass.jpg',
+        secondaryCaption: 'レモングラスと唐辛子で香り高く仕上げた蒸し貝。',
         items: [],
         groups: [
           {
@@ -281,10 +281,10 @@ export const jaContent: LocaleContent = {
         tabLabel: 'サラダ・前菜・キッズ',
         heading: 'サラダ・サイドディッシュ・キッズゾーン',
         intro: '爽やかな南国サラダや中部名物、韓国キムチ、お子様向けスナックまで幅広く揃えました。',
-        featuredImage: '/images/food-hot-appetizers.jpg',
-        featuredCaption: 'お子様にも人気の温かい前菜とスナック。',
-        secondaryImage: '/images/food-grilled-prawns-oysters.jpg',
-        secondaryCaption: 'テーブルで分け合える生春巻きや焼き物。',
+        featuredImage: '/images/fb-salad-station.jpg',
+        featuredCaption: '竹壁の前で並ぶフレッシュサラダ＆前菜カウンター。',
+        secondaryImage: '/images/food-hot-appetizers.jpg',
+        secondaryCaption: 'えびせんやフライなどお子様に人気のキッズゾーン。',
         items: [],
         groups: [
           {
@@ -328,9 +328,9 @@ export const jaContent: LocaleContent = {
         heading: 'ドリンク・無料アイス・スイーツ',
         intro: '無料アイスクリーム、7種の季節フルーツ、6種のミニケーキ、爽やかなお茶で穏やかな夜の締めくくりを。',
         featuredImage: '/images/food-drinks-desserts.jpg',
-        featuredCaption: '冷たいお茶サーバー・季節フルーツ・プチケーキ。',
-        secondaryImage: '/images/space-evening-lights.jpg',
-        secondaryCaption: 'ガラス瓶の灯りの下でゆったりとデザートタイム。',
+        featuredCaption: '冷たいお茶サーバー・季節フルーツ・ドリンク台。',
+        secondaryImage: '/images/fb-dessert-pastry-rack.jpg',
+        secondaryCaption: 'ミニケーキやプリンが並ぶ木製デザートラック。',
         items: [],
         groups: [
           {

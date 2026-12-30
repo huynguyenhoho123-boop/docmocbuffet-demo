@@ -96,7 +96,7 @@ export function VisitUsOverlaySection({
           </div>
 
           <SocialMiniLinks
-            channels={['docmoc', 'instagram', 'tiktok', 'kakao', 'telegram']}
+            channels={['docmoc', 'facebook', 'instagram', 'tiktok', 'kakao', 'telegram']}
             className="mt-6 border-t border-ink/15 pt-5 font-sans text-[10px] font-medium uppercase tracking-[0.15em] text-muted"
           />
 

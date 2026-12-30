@@ -73,7 +73,7 @@ export function NavigationHeader({
               className="hidden h-4 w-px bg-ink/20 md:inline-block"
             />
             <SocialMiniLinks
-              channels={['docmoc', 'instagram', 'tiktok', 'maps']}
+              channels={['docmoc', 'facebook', 'instagram', 'tiktok', 'maps']}
               iconOnly
               className="hidden gap-x-3 text-ink/75 md:flex"
             />
@@ -212,7 +212,7 @@ export function NavigationHeader({
               {content.address}
             </a>
             <SocialMiniLinks
-              channels={['docmoc', 'instagram', 'tiktok', 'maps']}
+              channels={['docmoc', 'facebook', 'instagram', 'tiktok', 'maps']}
               className="justify-center text-[11px] font-medium uppercase tracking-[0.14em] text-ink"
             />
             <a

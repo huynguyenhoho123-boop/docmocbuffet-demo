@@ -188,8 +188,8 @@ export const zhContent: LocaleContent = {
         intro: '每日精选越南中部海域鲜货，无论桌边炭火现烤还是涮入清甜海鲜锅都恰到好处。',
         featuredImage: '/images/food-prawns-oysters-ice.jpg',
         featuredCaption: '铺满大头虾、芝士生蚝与贝类的碎冰海鲜台。',
-        secondaryImage: '/images/food-fresh-crabs.jpg',
-        secondaryCaption: '每晚持续补给的鲜活梭子蟹与贝类。',
+        secondaryImage: '/images/fb-live-seafood-tanks.jpg',
+        secondaryCaption: '海鲜活水池前现挑的梭子蟹、大头虾、蛏子与花蛤。',
         items: [],
         groups: [
           {
@@ -230,8 +230,8 @@ export const zhContent: LocaleContent = {
         intro: '秘制腌料烤肉搭配 18 道越式、韩式及海鲜热菜，整晚持续新鲜补给。',
         featuredImage: '/images/food-bbq-meat-counter.jpg',
         featuredCaption: '秘制腌料炭火烤肉与金针菇肉卷。',
-        secondaryImage: '/images/food-babylon-snails.jpg',
-        secondaryCaption: '黄油蒜香花螺与多道热炒海鲜。',
+        secondaryImage: '/images/fb-steamed-clams-lemongrass.jpg',
+        secondaryCaption: '香茅青柠叶与红辣椒清蒸花蛤。',
         items: [],
         groups: [
           {
@@ -281,10 +281,10 @@ export const zhContent: LocaleContent = {
         tabLabel: '沙拉·小菜·儿童',
         heading: '沙拉台、特色小菜与儿童专区',
         intro: '清爽热带沙拉、越南中部经典小吃、韩式泡菜与儿童炸物，一站满足全家口味。',
-        featuredImage: '/images/food-hot-appetizers.jpg',
-        featuredCaption: '适合家庭与小朋友的热前菜及脆皮小食。',
-        secondaryImage: '/images/food-grilled-prawns-oysters.jpg',
-        secondaryCaption: '丰盛现烤与清新米纸卷搭配享用。',
+        featuredImage: '/images/fb-salad-station.jpg',
+        featuredCaption: '原竹墙前的专属新鲜沙拉与冷盘开胃台。',
+        secondaryImage: '/images/food-hot-appetizers.jpg',
+        secondaryCaption: '虾片、炸薯条与迷你点心组成的儿童专区。',
         items: [],
         groups: [
           {
@@ -328,9 +328,9 @@ export const zhContent: LocaleContent = {
         heading: '饮品、免费冰淇淋与甜品',
         intro: '免费不限量冰淇淋、7 种热带鲜果、6 款精致糕点与清爽茶饮，完美收尾惬意夜晚。',
         featuredImage: '/images/food-drinks-desserts.jpg',
-        featuredCaption: '冷饮机、7 种时令鲜果与 6 款精致糕点。',
-        secondaryImage: '/images/space-evening-lights.jpg',
-        secondaryCaption: '在玻璃花瓶暖灯下悠然品味餐后甜点。',
+        featuredCaption: '冷饮机、7 种时令鲜果与茶饮吧台。',
+        secondaryImage: '/images/fb-dessert-pastry-rack.jpg',
+        secondaryCaption: '原木多层架上的迷你蛋糕、泡芙与甜品杯。',
         items: [],
         groups: [
           {

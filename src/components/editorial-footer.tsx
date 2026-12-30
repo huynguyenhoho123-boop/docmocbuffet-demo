@@ -140,7 +140,7 @@ export function EditorialFooter({ content, onNavigate }: EditorialFooterProps) {
               ))}
             </ul>
             <SocialMiniLinks
-              channels={['docmoc', 'instagram', 'tiktok', 'kakao', 'telegram', 'maps']}
+              channels={['docmoc', 'facebook', 'instagram', 'tiktok', 'kakao', 'telegram', 'maps']}
               className="mt-5 border-t border-ink/15 pt-4 font-sans text-[10px] font-medium uppercase tracking-[0.14em] text-ocean-teal"
             />
           </div>
