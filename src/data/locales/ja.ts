@@ -193,7 +193,7 @@ export const jaContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: '活海鮮（生け簀）',
+            title: '01. 活海鮮（生け簀）',
             subtitle: '5種',
             items: [
               { name: 'シャコ（活）', description: '生け簀から揚げる甘み豊かな旬のシャコ。', tag: '活' },
@@ -204,7 +204,7 @@ export const jaContent: LocaleContent = {
             ],
           },
           {
-            title: '新鮮シーフード（氷上）',
+            title: '02. 新鮮シーフード（氷上）',
             subtitle: '12種',
             items: [
               { name: 'クレイフィッシュ（川エビ）', description: 'ぷりっとした身が炭火バター焼きに好相性。', tag: '名物' },
@@ -235,7 +235,7 @@ export const jaContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: 'BBQミート',
+            title: '03. BBQミート',
             subtitle: '4種',
             items: [
               { name: 'マリネ牛肉', description: '炭火でサッと炙ってジューシーに味わう牛肉。', tag: '名物' },
@@ -245,7 +245,7 @@ export const jaContent: LocaleContent = {
             ],
           },
           {
-            title: 'メイン料理 — 海鮮・炒め物',
+            title: '04. メイン料理 — 海鮮・炒め物',
             subtitle: '10品',
             items: [
               { name: 'シーフードマリナーラ', description: '魚介の旨みをトマトとハーブでまとめた一品。' },
@@ -261,7 +261,7 @@ export const jaContent: LocaleContent = {
             ],
           },
           {
-            title: 'メイン料理 — 麺・ご飯・定番',
+            title: '05. メイン料理 — 麺・ご飯・定番',
             subtitle: '8品',
             items: [
               { name: '韓国チャプチェ', description: 'ごま油香る春雨と彩り野菜の人気メニュー。' },
@@ -288,7 +288,7 @@ export const jaContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: 'サラダステーション',
+            title: '06. サラダステーション',
             subtitle: '4品',
             items: [
               { name: 'コショウソウのサラダ', description: '地元で親しまれるみずみずしい薬草サラダ。' },
@@ -298,7 +298,7 @@ export const jaContent: LocaleContent = {
             ],
           },
           {
-            title: 'サイドディッシュ',
+            title: '07. サイドディッシュ',
             subtitle: '7品',
             items: [
               { name: '蒸しとうもろこし＆さつまいも', description: '素材本来の優しい甘みを生かした温前菜。' },
@@ -311,7 +311,7 @@ export const jaContent: LocaleContent = {
             ],
           },
           {
-            title: 'キッズゾーン',
+            title: '08. キッズゾーン',
             subtitle: '4品',
             items: [
               { name: '揚げさつまいもボール', description: '外はカリッと中はもちっと甘い人気スナック。' },
@@ -334,16 +334,7 @@ export const jaContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: 'デザート＆無料アイスクリーム',
-            subtitle: 'チケットに含まれます',
-            items: [
-              { name: 'アイスクリーム（無料）', description: 'ビュッフェご利用の皆様へ食べ放題でご提供。', tag: '無料' },
-              { name: '季節のトロピカルフルーツ7種', description: 'スイカ・オレンジ・メロンなど日替わり旬の果物。' },
-              { name: 'プチケーキ・ペイストリー6種', description: 'ミニスポンジやクリームケーキなど多彩な甘味。' },
-            ],
-          },
-          {
-            title: 'ドリンク',
+            title: '09. ドリンク',
             subtitle: 'セルフサービス5種',
             items: [
               { name: 'コーヒー', description: '香り高いベトナムコーヒーをご用意。' },
@@ -351,6 +342,15 @@ export const jaContent: LocaleContent = {
               { name: 'フレッシュウォーター', description: '冷たいミネラルウォーターをご自由に。' },
               { name: 'インディアンビーンティー', description: '香ばしくさっぱりとした焼き物向けのお茶。' },
               { name: 'パンダンティー', description: '爽やかなパンダンリーフの香り広がる冷茶。' },
+            ],
+          },
+          {
+            title: '10. デザート＆無料アイスクリーム',
+            subtitle: 'チケットに含まれます',
+            items: [
+              { name: 'アイスクリーム（無料）', description: 'ビュッフェご利用の皆様へ食べ放題でご提供。', tag: '無料' },
+              { name: '季節のトロピカルフルーツ7種', description: 'スイカ・オレンジ・メロンなど日替わり旬の果物。' },
+              { name: 'プチケーキ・ペイストリー6種', description: 'ミニスポンジやクリームケーキなど多彩な甘味。' },
             ],
           },
         ],

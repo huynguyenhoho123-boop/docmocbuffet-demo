@@ -211,7 +211,7 @@ export const enContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: '04. Fresh Seafood Selection',
+            title: '01. Fresh Seafood Selection',
             subtitle: '12 chilled varieties',
             items: [
               { name: 'Crayfish', description: 'Firm coastal lobster-style tail ideal for butter grilling.', tag: 'Signature' },
@@ -229,7 +229,7 @@ export const enContent: LocaleContent = {
             ],
           },
           {
-            title: '05. Live Seafood Selection',
+            title: '02. Live Seafood Selection',
             subtitle: '05 live tank picks',
             items: [
               { name: 'Live Mantis Shrimp', description: 'Sweet, tender catch lifted fresh from live coastal tanks.', tag: 'Live' },
@@ -253,7 +253,7 @@ export const enContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: '06. BBQ & Grilled Meats',
+            title: '03. BBQ & Grilled Meats',
             subtitle: '04 grill cuts',
             items: [
               { name: 'Grilled Beef', description: 'Tender beef sliced for quick searing over glowing charcoal.', tag: 'Signature' },
@@ -263,7 +263,7 @@ export const enContent: LocaleContent = {
             ],
           },
           {
-            title: '03. Hot Dishes & Main Courses — Vietnamese Specialties',
+            title: '04. Hot Dishes — Vietnamese Specialties',
             subtitle: '08 local classics',
             items: [
               { name: 'Whole Steamed Chicken with Vietnamese Lemon Leaves', description: 'Fragrant, tender poultry perfumed with kaffir lime leaves.' },
@@ -277,7 +277,7 @@ export const enContent: LocaleContent = {
             ],
           },
           {
-            title: '03. Hot Dishes & Main Courses — Asian & International Favorites',
+            title: '05. Hot Dishes — Asian & International Favorites',
             subtitle: '09 hot kitchen plates',
             items: [
               { name: 'Korean Japchae Glass Noodles', description: 'Springy glass noodles tossed with sesame and crisp vegetables.' },
@@ -305,7 +305,7 @@ export const enContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: '01. Salad & Fresh Starters',
+            title: '06. Salad & Fresh Starters',
             subtitle: '04 fresh picks',
             items: [
               { name: 'Vietnamese Pepper Elder Leaf Salad', description: 'Wild local herb salad dressed lightly with tangy vinaigrette.' },
@@ -315,7 +315,7 @@ export const enContent: LocaleContent = {
             ],
           },
           {
-            title: '02. Vietnamese Side Dishes',
+            title: '07. Vietnamese Side Dishes',
             subtitle: '07 classics',
             items: [
               { name: 'Steamed Corn & Sweet Potatoes', description: 'Naturally sweet rustic sides served warm from the steamer.' },
@@ -328,7 +328,7 @@ export const enContent: LocaleContent = {
             ],
           },
           {
-            title: "07. Kids' Corner",
+            title: "08. Kids' Corner",
             subtitle: '04 family favorites',
             items: [
               { name: 'Crispy Sweet Potato Balls', description: 'Golden, chewy sweet bites loved by kids of every age.' },
@@ -351,7 +351,7 @@ export const enContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: '08. Beverages',
+            title: '09. Beverages',
             subtitle: '05 self-serve pours',
             items: [
               { name: 'Freshly Brewed Coffee', description: 'Rich Vietnamese brew available at the beverage counter.' },
@@ -362,7 +362,7 @@ export const enContent: LocaleContent = {
             ],
           },
           {
-            title: '09. Desserts & Fresh Fruits',
+            title: '10. Desserts & Fresh Fruits',
             subtitle: 'Included with every ticket',
             items: [
               { name: 'Ice Cream', description: 'Chilled scoops available all evening at the dessert station.' },

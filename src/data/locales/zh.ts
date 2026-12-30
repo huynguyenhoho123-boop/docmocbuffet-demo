@@ -193,7 +193,7 @@ export const zhContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: '活水海鲜',
+            title: '01. 活水海鲜',
             subtitle: '5 款',
             items: [
               { name: '鲜活皮皮虾', description: '现捞鲜活皮皮虾，肉质细嫩清甜。', tag: '鲜活' },
@@ -204,7 +204,7 @@ export const zhContent: LocaleContent = {
             ],
           },
           {
-            title: '冰镇新鲜海鲜',
+            title: '02. 冰镇新鲜海鲜',
             subtitle: '12 款',
             items: [
               { name: '海螯虾 / 小龙虾尾', description: '肉质紧实，适合黄油炭烤。', tag: '招牌' },
@@ -235,7 +235,7 @@ export const zhContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: 'BBQ 烤肉',
+            title: '03. BBQ 烤肉',
             subtitle: '4 款',
             items: [
               { name: '秘制腌制牛肉', description: '嫩滑多汁，快烤锁住肉香。', tag: '招牌' },
@@ -245,7 +245,7 @@ export const zhContent: LocaleContent = {
             ],
           },
           {
-            title: '主菜 — 海鲜与热炒',
+            title: '04. 主菜 — 海鲜与热炒',
             subtitle: '10 道',
             items: [
               { name: '海鲜番茄意酱（Marinara）', description: '多种海鲜佐香草番茄酱慢炖。' },
@@ -261,7 +261,7 @@ export const zhContent: LocaleContent = {
             ],
           },
           {
-            title: '主菜 — 面食·米饭·经典',
+            title: '05. 主菜 — 面食·米饭·经典',
             subtitle: '8 道',
             items: [
               { name: '韩式杂菜炒粉', description: '麻油香气十足的爽滑红薯粉。' },
@@ -288,7 +288,7 @@ export const zhContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: '沙拉台',
+            title: '06. 沙拉台',
             subtitle: '4 款',
             items: [
               { name: '胡椒草沙拉', description: '清新爽口的当地草本拌菜。' },
@@ -298,7 +298,7 @@ export const zhContent: LocaleContent = {
             ],
           },
           {
-            title: '特色小菜',
+            title: '07. 特色小菜',
             subtitle: '7 款',
             items: [
               { name: '清蒸玉米与红薯', description: '香甜软糯的健康热食小点。' },
@@ -311,7 +311,7 @@ export const zhContent: LocaleContent = {
             ],
           },
           {
-            title: '儿童专区',
+            title: '08. 儿童专区',
             subtitle: '4 款',
             items: [
               { name: '炸紫薯/地瓜球', description: '外酥里糯，香甜软萌。' },
@@ -334,16 +334,7 @@ export const zhContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: '甜点与免费冰淇淋',
-            subtitle: '门票内已包含',
-            items: [
-              { name: '免费冰淇淋', description: '每位自助餐贵宾均可不限量享用。', tag: '免费' },
-              { name: '7 种时令热带水果', description: '西瓜、橙子、蜜瓜等每日鲜切。' },
-              { name: '6 款精致糕点', description: '迷你蛋糕、奶油甜点与小点心。' },
-            ],
-          },
-          {
-            title: '饮品台',
+            title: '09. 饮品台',
             subtitle: '5 款自助畅饮',
             items: [
               { name: '咖啡', description: '香醇浓郁的越式风味咖啡。' },
@@ -351,6 +342,15 @@ export const zhContent: LocaleContent = {
               { name: '冰镇纯净水', description: '全晚自助免费取用。' },
               { name: '印度豆茶', description: '清爽回甘，佐烤肉正好。' },
               { name: '班兰叶茶', description: '散发淡雅班兰清香的冰凉茶饮。' },
+            ],
+          },
+          {
+            title: '10. 甜点与免费冰淇淋',
+            subtitle: '门票内已包含',
+            items: [
+              { name: '免费冰淇淋', description: '每位自助餐贵宾均可不限量享用。', tag: '免费' },
+              { name: '7 种时令热带水果', description: '西瓜、橙子、蜜瓜等每日鲜切。' },
+              { name: '6 款精致糕点', description: '迷你蛋糕、奶油甜点与小点心。' },
             ],
           },
         ],

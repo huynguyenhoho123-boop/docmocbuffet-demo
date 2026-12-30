@@ -193,7 +193,7 @@ export const koContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: '활해산물 (수조)',
+            title: '01. 활해산물 (수조)',
             subtitle: '5종',
             items: [
               { name: '갯가재 (활)', description: '수조에서 바로 건져 올리는 달콤한 제철 갯가재.', tag: '활' },
@@ -204,7 +204,7 @@ export const koContent: LocaleContent = {
             ],
           },
           {
-            title: '신선 해산물 (얼음)',
+            title: '02. 신선 해산물 (얼음)',
             subtitle: '12종',
             items: [
               { name: '민물가재 (크레이피시)', description: '버터 구이와 찰떡궁합인 탱글한 살.', tag: '시그니처' },
@@ -235,7 +235,7 @@ export const koContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: 'BBQ 육류',
+            title: '03. BBQ 육류',
             subtitle: '4종',
             items: [
               { name: '양념 소고기', description: '숯불에 빠르게 구워 촉촉하게 즐기는 소고기.', tag: '시그니처' },
@@ -245,7 +245,7 @@ export const koContent: LocaleContent = {
             ],
           },
           {
-            title: '메인 요리 — 해산물 & 볶음',
+            title: '04. 메인 요리 — 해산물 & 볶음',
             subtitle: '10종',
             items: [
               { name: '씨푸드 마리나라', description: '신선한 해산물을 토마토 허브 소스에 졸인 요리.' },
@@ -261,7 +261,7 @@ export const koContent: LocaleContent = {
             ],
           },
           {
-            title: '메인 요리 — 면·밥·클래식',
+            title: '05. 메인 요리 — 면·밥·클래식',
             subtitle: '8종',
             items: [
               { name: '한국 잡채', description: '참기름 향이 솔솔 나는 탱글한 당면과 채소 볶음.' },
@@ -288,7 +288,7 @@ export const koContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: '샐러드 스테이션',
+            title: '06. 샐러드 스테이션',
             subtitle: '4종',
             items: [
               { name: '페퍼 엘더 샐러드', description: '현지 신선 허브에 산뜻한 드레싱을 곁들인 샐러드.' },
@@ -298,7 +298,7 @@ export const koContent: LocaleContent = {
             ],
           },
           {
-            title: '사이드 디쉬',
+            title: '07. 사이드 디쉬',
             subtitle: '7종',
             items: [
               { name: '찐 옥수수 & 고구마', description: '따뜻하고 달콤하게 쪄낸 소박한 사이드.' },
@@ -311,7 +311,7 @@ export const koContent: LocaleContent = {
             ],
           },
           {
-            title: '키즈 존',
+            title: '08. 키즈 존',
             subtitle: '4종',
             items: [
               { name: '고구마 볼 튀김', description: '겉은 바삭하고 속은 쫀득달콤한 어린이 인기 메뉴.' },
@@ -334,16 +334,7 @@ export const koContent: LocaleContent = {
         items: [],
         groups: [
           {
-            title: '디저트 & 무료 아이스크림',
-            subtitle: '티켓 포함 혜택',
-            items: [
-              { name: '무료 아이스크림', description: '모든 뷔페 고객님께 무제한으로 제공되는 아이스크림.', tag: '무료' },
-              { name: '계절 열대 과일 7종', description: '수박, 오렌지, 멜론 등 매일 신선하게 손질한 과일.' },
-              { name: '미니 페이스트리 & 케이크 6종', description: '부드러운 스펀지 케이크와 크림 디저트 모둠.' },
-            ],
-          },
-          {
-            title: '음료',
+            title: '09. 음료',
             subtitle: '셀프 디스펜서 5종',
             items: [
               { name: '커피', description: '진하고 향긋한 베트남 커피.' },
@@ -351,6 +342,15 @@ export const koContent: LocaleContent = {
               { name: '생수', description: '언제든 시원하게 이용 가능한 정수.' },
               { name: '인디언 빈 티', description: '구수하고 깔끔해 BBQ와 잘 어울리는 차.' },
               { name: '판단 티', description: '은은한 판단잎 향이 퍼지는 시원한 차.' },
+            ],
+          },
+          {
+            title: '10. 디저트 & 무료 아이스크림',
+            subtitle: '티켓 포함 혜택',
+            items: [
+              { name: '무료 아이스크림', description: '모든 뷔페 고객님께 무제한으로 제공되는 아이스크림.', tag: '무료' },
+              { name: '계절 열대 과일 7종', description: '수박, 오렌지, 멜론 등 매일 신선하게 손질한 과일.' },
+              { name: '미니 페이스트리 & 케이크 6종', description: '부드러운 스펀지 케이크와 크림 디저트 모둠.' },
             ],
           },
         ],
