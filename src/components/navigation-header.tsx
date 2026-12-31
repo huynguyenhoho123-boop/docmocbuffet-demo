@@ -135,7 +135,7 @@ export function NavigationHeader({
         <div
           role="dialog"
           aria-modal="true"
-          className="fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto bg-ivory px-6 py-6 text-ink md:px-14 md:py-10"
+          className="animate-drawer-in fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto bg-ivory px-6 py-6 text-ink md:px-14 md:py-10"
         >
           <span
             aria-hidden="true"

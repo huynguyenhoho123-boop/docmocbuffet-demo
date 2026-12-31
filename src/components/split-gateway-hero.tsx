@@ -62,7 +62,7 @@ export function SplitGatewayHero({
           type="button"
           onClick={onExploreGarden}
           onMouseEnter={() => setHoveredSide('left')}
-          className={`group relative flex h-[300px] w-full cursor-pointer flex-col items-center justify-end overflow-hidden text-center transition-all duration-700 ease-out focus:outline-none sm:h-[340px] md:h-full ${
+          className={`animate-gateway-left group relative flex h-[300px] w-full cursor-pointer flex-col items-center justify-end overflow-hidden text-center transition-all duration-700 ease-out focus:outline-none sm:h-[340px] md:h-full ${
             hoveredSide === 'right' ? 'brightness-[0.76]' : 'brightness-100'
           }`}
         >
@@ -91,7 +91,7 @@ export function SplitGatewayHero({
           type="button"
           onClick={onOpenMenu}
           onMouseEnter={() => setHoveredSide('right')}
-          className={`group relative flex h-[280px] w-full cursor-pointer flex-col items-center justify-center overflow-hidden text-center transition-all duration-700 ease-out focus:outline-none sm:h-[320px] md:h-full ${
+          className={`animate-gateway-right group relative flex h-[280px] w-full cursor-pointer flex-col items-center justify-center overflow-hidden text-center transition-all duration-700 ease-out focus:outline-none sm:h-[320px] md:h-full ${
             hoveredSide === 'left' ? 'brightness-[0.76]' : 'brightness-100'
           }`}
         >
@@ -121,7 +121,7 @@ export function SplitGatewayHero({
       </div>
 
       {/* Slim warm-ivory utility bar right beneath the 50/50 split */}
-      <div className="border-b border-ink/15 bg-ivory px-5 py-3.5 md:px-10">
+      <div className="animate-gateway-up border-b border-ink/15 bg-ivory px-5 py-3.5 md:px-10">
         <div className="mx-auto flex max-w-[1440px] flex-col items-center justify-between gap-3 lg:flex-row">
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 font-sans text-[11px] text-muted lg:justify-start">
             <a

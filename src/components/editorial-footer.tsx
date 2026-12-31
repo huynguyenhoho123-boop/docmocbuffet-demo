@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react';
 import { BRAND_STATIC } from '../data/locales';
 import type { LocaleContent } from '../data/types';
 import { SocialMiniLinks } from './social-mini-links';
+import { RevealFrame } from './reveal-frame';
 
 interface EditorialFooterProps {
   content: LocaleContent;
@@ -21,9 +22,9 @@ export function EditorialFooter({ content, onNavigate }: EditorialFooterProps) {
   };
 
   return (
-    <footer>
+    <footer className="overflow-x-clip">
       <section className="border-t border-ink/10 bg-beige py-14">
-        <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-6 px-5 md:flex-row md:px-10">
+        <RevealFrame variant="slide-up" className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-6 px-5 md:flex-row md:px-10">
           <div>
             <h3 className="ui-track font-sans text-xs font-semibold uppercase tracking-[0.18em] text-ink">
               {footer.newsletterTitle}
@@ -58,12 +59,12 @@ export function EditorialFooter({ content, onNavigate }: EditorialFooterProps) {
               </button>
             </form>
           )}
-        </div>
+        </RevealFrame>
       </section>
 
       <div className="bg-peach py-16 text-ink md:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 sm:grid-cols-2 lg:grid-cols-4 md:px-10">
-          <div>
+          <RevealFrame variant="slide-up" delayMs={0}>
             <p className="font-display text-2xl font-semibold tracking-[0.16em] text-ocean-teal">
               {content.brandShortName}
             </p>
@@ -73,9 +74,9 @@ export function EditorialFooter({ content, onNavigate }: EditorialFooterProps) {
             <p className="mt-5 font-serif text-sm leading-relaxed text-ink/80">
               {footer.about}
             </p>
-          </div>
+          </RevealFrame>
 
-          <div>
+          <RevealFrame variant="slide-up" delayMs={80}>
             <h4 className="ui-track mb-4 font-sans text-[11px] font-semibold uppercase tracking-[0.2em] text-ink">
               {footer.exploreHeading}
             </h4>
@@ -92,9 +93,9 @@ export function EditorialFooter({ content, onNavigate }: EditorialFooterProps) {
                 </li>
               ))}
             </ul>
-          </div>
+          </RevealFrame>
 
-          <div>
+          <RevealFrame variant="slide-up" delayMs={160}>
             <h4 className="ui-track mb-4 font-sans text-[11px] font-semibold uppercase tracking-[0.2em] text-ink">
               {footer.contactHeading}
             </h4>
@@ -128,9 +129,9 @@ export function EditorialFooter({ content, onNavigate }: EditorialFooterProps) {
               </p>
               <p>{content.capacity}</p>
             </div>
-          </div>
+          </RevealFrame>
 
-          <div>
+          <RevealFrame variant="slide-up" delayMs={240}>
             <h4 className="ui-track mb-4 font-sans text-[11px] font-semibold uppercase tracking-[0.2em] text-ink">
               {footer.policiesHeading}
             </h4>
@@ -143,7 +144,7 @@ export function EditorialFooter({ content, onNavigate }: EditorialFooterProps) {
               channels={['docmoc', 'facebook', 'instagram', 'tiktok', 'kakao', 'telegram', 'maps']}
               className="mt-5 border-t border-ink/15 pt-4 font-sans text-[10px] font-medium uppercase tracking-[0.14em] text-ocean-teal"
             />
-          </div>
+          </RevealFrame>
         </div>
 
         <div className="mx-auto mt-14 max-w-7xl border-t border-ink/15 px-5 pt-6 text-center font-sans text-[11px] tracking-[0.06em] text-ink/70 md:flex md:items-center md:justify-between md:px-10 md:text-left">

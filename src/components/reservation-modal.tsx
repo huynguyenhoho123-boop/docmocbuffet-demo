@@ -41,11 +41,11 @@ export function ReservationModal({
       role="dialog"
       aria-modal="true"
       onClick={resetAndClose}
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#121617]/70 p-4 backdrop-blur-sm"
+      className="animate-backdrop-in fixed inset-0 z-50 flex items-center justify-center bg-[#121617]/70 p-4 backdrop-blur-sm"
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="relative max-h-[92vh] w-full max-w-xl overflow-y-auto border border-ink/15 bg-ivory p-7 text-ink md:p-10"
+        className="animate-lightbox-in relative max-h-[92vh] w-full max-w-xl overflow-y-auto border border-ink/15 bg-ivory p-7 text-ink md:p-10"
       >
         <button
           type="button"

@@ -1,4 +1,5 @@
 import type { LocaleContent } from '../data/types';
+import { RevealFrame } from './reveal-frame';
 
 interface EditorialQuoteAndIntroProps {
   content: LocaleContent;
@@ -6,8 +7,8 @@ interface EditorialQuoteAndIntroProps {
 
 export function EditorialQuoteAndIntro({ content }: EditorialQuoteAndIntroProps) {
   return (
-    <section className="paper-grain relative overflow-hidden py-24 md:py-36">
-      <div className="mx-auto max-w-4xl px-6 text-center md:px-10">
+    <section className="paper-grain relative overflow-x-clip py-24 md:py-36">
+      <RevealFrame variant="slide-down" className="mx-auto max-w-4xl px-6 text-center md:px-10">
         <p className="ui-track mb-7 font-sans text-[11px] font-medium uppercase tracking-[0.26em] text-teal">
           {content.quote.eyebrow}
         </p>
@@ -21,9 +22,9 @@ export function EditorialQuoteAndIntro({ content }: EditorialQuoteAndIntroProps)
         <div className="tile-divider my-12 md:my-16" aria-hidden="true">
           <span className="inline-block h-2.5 w-2.5 rotate-45 border border-terracotta/70" />
         </div>
-      </div>
+      </RevealFrame>
 
-      <div className="mx-auto max-w-6xl px-5 md:px-10">
+      <RevealFrame variant="curtain-up" delayMs={140} className="mx-auto max-w-6xl px-5 md:px-10">
         <figure className="relative">
           <div className="overflow-hidden border border-ink/10 bg-sand p-2 md:p-3">
             <div className="aspect-[16/10] w-full overflow-hidden md:aspect-[16/9]">
@@ -41,7 +42,7 @@ export function EditorialQuoteAndIntro({ content }: EditorialQuoteAndIntroProps)
             </span>
           </figcaption>
         </figure>
-      </div>
+      </RevealFrame>
     </section>
   );
 }

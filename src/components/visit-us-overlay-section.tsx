@@ -2,6 +2,7 @@ import { Clock, MapPin, Phone, Mail, ExternalLink } from 'lucide-react';
 import { BRAND_STATIC } from '../data/locales';
 import type { LocaleContent } from '../data/types';
 import { SocialMiniLinks } from './social-mini-links';
+import { RevealFrame } from './reveal-frame';
 
 interface VisitUsOverlaySectionProps {
   content: LocaleContent;
@@ -27,7 +28,7 @@ export function VisitUsOverlaySection({
       <div className="pointer-events-none absolute inset-0 bg-[#172122]/40" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 md:px-10">
-        <div className="max-w-lg border border-ink/10 bg-ivory/95 p-8 shadow-sm backdrop-blur-md md:p-12">
+        <RevealFrame variant="slide-left" delayMs={100} className="max-w-lg border border-ink/10 bg-ivory/95 p-8 shadow-sm backdrop-blur-md md:p-12">
           <p className="ui-track font-sans text-[11px] font-medium uppercase tracking-[0.24em] text-terracotta">
             {visit.eyebrow}
           </p>
@@ -118,7 +119,7 @@ export function VisitUsOverlaySection({
               <ExternalLink className="h-3.5 w-3.5" strokeWidth={1.5} />
             </a>
           </div>
-        </div>
+        </RevealFrame>
       </div>
     </section>
   );

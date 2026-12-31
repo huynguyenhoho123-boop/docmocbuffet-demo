@@ -3,6 +3,7 @@ import { Clock, Sparkles } from 'lucide-react';
 import type { LocaleContent, MenuTabId } from '../data/types';
 import { MenuPricingBar, type CurrencyMode } from './menu-pricing-bar';
 import { MenuSheetLightbox } from './menu-sheet-lightbox';
+import { RevealFrame } from './reveal-frame';
 
 interface InteractiveMenuSectionProps {
   content: LocaleContent;
@@ -26,17 +27,17 @@ export function InteractiveMenuSection({
   return (
     <section
       id="menus"
-      className="scroll-mt-16 border-y border-ink/10 bg-sand/55 py-24 md:py-32"
+      className="scroll-mt-16 overflow-x-clip border-y border-ink/10 bg-sand/55 py-24 md:py-32"
     >
       <div className="mx-auto max-w-7xl px-5 md:px-10">
-        <div className="mx-auto max-w-2xl text-center">
+        <RevealFrame variant="slide-down" className="mx-auto max-w-2xl text-center">
           <p className="ui-track mb-4 font-sans text-[11px] font-medium uppercase tracking-[0.24em] text-terracotta">
             {menu.eyebrow}
           </p>
           <h2 className="font-display text-3xl font-normal text-ink md:text-5xl">
             {menu.title}
           </h2>
-        </div>
+        </RevealFrame>
 
         <MenuPricingBar
           menu={menu}
@@ -74,7 +75,7 @@ export function InteractiveMenuSection({
         <div className="mt-10 grid items-start gap-10 border border-ink/10 bg-ivory p-6 md:grid-cols-12 md:gap-12 md:p-12">
           {/* Left media column: featured + optional paired real photo */}
           <div className="space-y-6 md:col-span-4">
-            <figure>
+            <figure key={`${activeTab}-primary`} className="animate-menu-photo-left">
               <div className="overflow-hidden border border-ink/10 bg-sand p-1.5">
                 <div
                   className={`w-full overflow-hidden ${
@@ -82,7 +83,6 @@ export function InteractiveMenuSection({
                   }`}
                 >
                   <img
-                    key={current.featuredImage}
                     src={current.featuredImage}
                     alt={current.featuredCaption || current.heading}
                     className="h-full w-full object-cover object-center transition-transform duration-700 hover:scale-[1.03]"
@@ -97,11 +97,10 @@ export function InteractiveMenuSection({
             </figure>
 
             {current.secondaryImage && (
-              <figure>
+              <figure key={`${activeTab}-secondary`} className="animate-menu-photo-up">
                 <div className="overflow-hidden border border-ink/10 bg-sand p-1.5">
                   <div className="aspect-[4/3] w-full overflow-hidden">
                     <img
-                      key={current.secondaryImage}
                       src={current.secondaryImage}
                       alt={current.secondaryCaption || current.heading}
                       className="h-full w-full object-cover object-center transition-transform duration-700 hover:scale-[1.03]"
@@ -123,7 +122,7 @@ export function InteractiveMenuSection({
           </div>
 
           {/* Right menu column */}
-          <div className="md:col-span-8">
+          <div key={`${activeTab}-dishes`} className="animate-menu-photo-up md:col-span-8">
             <h3 className="font-display text-2xl font-normal text-ink md:text-3xl">
               {current.heading}
             </h3>
