@@ -47,7 +47,7 @@ export function FaqAccordionSection({ content }: FaqAccordionSectionProps) {
                       {item.question}
                     </span>
                     <span
-                      className={`shrink-0 transition-transform duration-300 ${
+                      className={`shrink-0 transition-transform duration-500 ${
                         isOpen ? 'rotate-180 text-terracotta' : 'text-ink/70'
                       }`}
                     >
@@ -59,7 +59,7 @@ export function FaqAccordionSection({ content }: FaqAccordionSectionProps) {
                     </span>
                   </button>
                   <div
-                    className={`grid transition-all duration-300 ease-out ${
+                    className={`grid transition-all duration-500 ease-out ${
                       isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
                     }`}
                   >
